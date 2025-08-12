@@ -13,7 +13,7 @@ Email Me 👉 ✉️ **ranakumarsingh65@gmail.com** For Collaboration/Project or
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
 ## 🌐 Socials:
-[![LinkedIn](https://www.linkedin.com/in/rana-singh-241560239)](https://linkedin.com/in/Rana singh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ranakumarsingh@gmail.com) 
+[![LinkedIn](https://www.linkedin.com/in/rana-singh-241560239)] [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ranakumarsingh@gmail.com) 
 <!-- Snake Game Repo View -->
 
 <div align="center">
